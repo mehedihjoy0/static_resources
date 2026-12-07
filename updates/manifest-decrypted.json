@@ -102,6 +102,35 @@
       ],
       "version": "3.2.1-deddd69",
       "incremental": 1791205114
+    },
+    {
+      "datetime": 1796652001,
+      "device": "m51",
+      "filename": "UN1CA_3.2.1-69d48d8_20261207_m51-decrypted-sign.zip",
+      "id": "1c35123fb97b68bbfe36cc7d70b1623d9e04e008d9b860af934d184832462cc4",
+      "patch": "2026-08-05",
+      "size": 5268483621,
+      "urls": [
+        "https://github.com/mehedihjoy0/static_resources/releases/download/3.2.1-69d48d8/UN1CA_3.2.1-69d48d8_20261207_m51-decrypted-sign.zip.00",
+        "https://github.com/mehedihjoy0/static_resources/releases/download/3.2.1-69d48d8/UN1CA_3.2.1-69d48d8_20261207_m51-decrypted-sign.zip.01",
+        "https://github.com/mehedihjoy0/static_resources/releases/download/3.2.1-69d48d8/UN1CA_3.2.1-69d48d8_20261207_m51-decrypted-sign.zip.02",
+        "https://github.com/mehedihjoy0/static_resources/releases/download/3.2.1-69d48d8/UN1CA_3.2.1-69d48d8_20261207_m51-decrypted-sign.zip.03"
+      ],
+      "version": "3.2.1-69d48d8",
+      "incremental": 0
+    },
+    {
+      "datetime": 1796652001,
+      "device": "m51",
+      "filename": "UN1CA_3.2.1-69d48d8_20261207_m51_INCREMENTAL_1793797801-decrypted-sign.zip",
+      "id": "9d2ff312dbc7a6323ae95cbb296d5969b2a950878f85db75ddde06e9d6c3a1bd",
+      "patch": "2026-08-05",
+      "size": 67337676,
+      "urls": [
+        "https://github.com/mehedihjoy0/static_resources/releases/download/3.2.1-69d48d8/UN1CA_3.2.1-69d48d8_20261207_m51_INCREMENTAL_1793797801-decrypted-sign.zip"
+      ],
+      "version": "3.2.1-69d48d8",
+      "incremental": 1793797801
     }
   ]
 }

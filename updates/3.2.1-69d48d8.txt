@@ -1,0 +1,3 @@
+- Added V2 Encryption on encrypted build 
+- Disabled legacy sdcardfs 
+- Enabled FUSE passthrough
